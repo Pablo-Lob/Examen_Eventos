@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mi Cine UAX</string>
+    <string name="login_btn">Entrar</string>
+    <string name="settings">Ajustes</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="desc_label">Descripción:</string>
+</resources>

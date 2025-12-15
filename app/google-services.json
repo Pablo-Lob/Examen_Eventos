@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391793482720",
+    "project_id": "examen-eventos",
+    "storage_bucket": "examen-eventos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391793482720:android:ed5fc0c034ea2750076985",
+        "android_client_info": {
+          "package_name": "com.example.examen_eventos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_8l3u-2I41Z-1Y-LSPwR5sPanwbxCbTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

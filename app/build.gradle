@@ -1,0 +1,59 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
+}
+
+android {
+    namespace 'com.example.examen_eventos'
+    compileSdk {
+        // Ojo, si el 36 te da problemas, bájalo a 34 o 35, pero lo dejo como me lo has pasado
+        version = release(36)
+    }
+
+    defaultConfig {
+        applicationId "com.example.examen_eventos"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // --- Tus dependencias originales del catálogo ---
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.firebase.auth
+
+    // --- NUEVAS DEPENDENCIAS PARA LA PRÁCTICA ---
+
+    // Para la arquitectura MVVM (ViewModel y LiveData) - Vital para la UD10
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.6.1'
+
+    // Para cargar las imágenes de las pelis desde internet (Glide)
+    implementation 'com.github.bumptech.glide:glide:4.15.1'
+
+    // Para procesar el JSON de la lista de películas (Gson)
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // --- Tests ---
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}
